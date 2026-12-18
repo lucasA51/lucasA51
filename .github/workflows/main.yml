@@ -2,30 +2,33 @@ name: Generate Datas
 
 on:
   schedule:
-    - cron: "0 */12 * * *"  # Runs every 12 hours
+    - cron: "0 */12 * * *" # Runs every 12 hours
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
     name: Jobs to update datas
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
-      - name: Create dist Directory
-        run: mkdir -p dist
-
-      - name: Generate Snake Animation
-        uses: Platane/snk@master
+      - name: Generate Snake Animation (light and dark)
+        uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: lucasA51
-          svg_out_path: dist/github-contribution-grid-snake.svg
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#22d3ee&color_dots=#161b22,#2e1f5e,#4c2a9c,#7c3aed,#a78bfa
 
       - name: Check Generated Files
-        run: ls -lah dist  # Debugging step
+        run: ls -lah dist # Debugging step
 
-      - name: Deploy to GitHub Pages
+      - name: Deploy to output branch
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           branch: output
