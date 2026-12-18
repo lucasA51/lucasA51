@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="262" viewBox="0 0 600 262" role="img" aria-label="Portfólio Pessoal: Site responsivo em que todo o conteúdo vem de um arquivo de dados e as páginas são montadas com JavaScript puro.">
+  <title>Portfólio Pessoal</title>
+  <defs>
+    <linearGradient id="bportfolio" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".85"/><stop offset=".45" stop-color="#30363d"/><stop offset="1" stop-color="#30363d"/>
+    </linearGradient>
+    <radialGradient id="bportfoliog" cx="1" cy="0" r="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".18"/><stop offset=".6" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bportfolioi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  </defs>
+  <rect x=".75" y=".75" width="598.5" height="260.5" rx="16" fill="#0d1117"/>
+  <rect x=".75" y=".75" width="598.5" height="260.5" rx="16" fill="url(#bportfoliog)"/>
+  <rect x=".75" y=".75" width="598.5" height="260.5" rx="16" fill="none" stroke="url(#bportfolio)" stroke-width="1.5"/>
+  <rect x="32" y="28" width="30" height="30" rx="8" fill="url(#bportfolioi)"/>
+  <text x="47" y="48" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="700" fill="#0d1117">&lt;/&gt;</text>
+  <text x="74" y="48" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="1.2" fill="#22d3ee">PROGRAMA TRILHAS · DESAFIO 1 E FINAL</text>
+  <text x="32" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="29" font-weight="700" fill="#e6edf3">Portfólio Pessoal</text>
+  <text x="32" y="136" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#8b949e">Site responsivo em que todo o conteúdo vem de um</text><text x="32" y="163" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#8b949e">arquivo de dados e as páginas são montadas com</text><text x="32" y="190" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#8b949e">JavaScript puro.</text>
+  <circle cx="38" cy="228" r="6" fill="#e34c26"/><text x="50" y="233.5" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c9d1d9" textLength="41" lengthAdjust="spacing">HTML</text><circle cx="119" cy="228" r="6" fill="#a371f7"/><text x="131" y="233.5" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c9d1d9" textLength="31" lengthAdjust="spacing">CSS</text><circle cx="190" cy="228" r="6" fill="#f1e05a"/><text x="202" y="233.5" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c9d1d9" textLength="80" lengthAdjust="spacing">JavaScript</text>
+  <g transform="translate(468 211)"><rect width="100" height="32" rx="16" fill="#0f2a1a" stroke="#238636"/><circle cx="20" cy="16" r="4.5" fill="#3fb950"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle><text x="58" y="21" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#3fb950">online</text></g>
+</svg>
