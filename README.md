@@ -25,6 +25,7 @@
 ## 🚀 Projetos em destaque
 
 <p align="center">
+  <a href="https://github.com/lucasA51/TreeWebApp"><img src="assets/projetos/arbor.svg" width="98.5%" alt="Arbor Dashboard: mapa interativo da arborização e do calor urbano em São Luís, Teresina, Rio de Janeiro e Cuiabá, com dados do Censo 2022, de satélites e do OpenStreetMap. TypeScript, React, Next.js, MapLibre, deck.gl e Python." /></a>
   <a href="https://github.com/lucasA51/Desafio2Trilhas"><img src="assets/projetos/desafio2.svg" width="49%" alt="Formulário de Inscrição (Desafio 2 do Programa Trilhas): página feita em dupla a partir do Figma, com máscaras e validação de nome, data, CPF, e-mail e telefone. HTML, CSS, JavaScript e Figma." /></a>
   <a href="https://github.com/lucasA51/PortifolioLucas"><img src="assets/projetos/portfolio.svg" width="49%" alt="Portfólio Pessoal (Desafio 1 e Desafio Final do Programa Trilhas): site responsivo montado com JavaScript puro a partir de um arquivo de dados. HTML, CSS e JavaScript." /></a>
   <a href="https://github.com/lucasA51/o-arauto-do-rei"><img src="assets/projetos/arauto.svg" width="49%" alt="O Arauto do Rei: portal de notícias temático de Game of Thrones com área administrativa e autenticação. Java, Spring Boot e Thymeleaf." /></a>
